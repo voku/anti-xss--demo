@@ -83,9 +83,9 @@
             <code class="break-word d-block">{% xss_clean %}{{ xss.xss|raw }}{% end_xss_clean %}</code>
             <p class="mt-3">Result with Twig escaping: <code>{% verbatim %}{{ xss.xss|escape }}{% endverbatim %}</code></p>
             <code class="break-word d-block">{{ xss.xss|escape }}</code>
-            <p>keyword(s): {% xss_clean %}{{ xss.keywords }}{% end_xss_clean %}</p>
-            <p>description: {% xss_clean %}{{ xss.desc }}{% end_xss_clean %}</p>
-            <p>by {% xss_clean %}{{ xss.author }}{% end_xss_clean %} | at {{ xss.date }}</p>
+            <p>keyword(s): {{ xss.keywords|xss_clean|e }}</p>
+            <p>description: {{ xss.desc|xss_clean|e }}</p>
+            <p>by {{ xss.author|xss_clean|e }} | at {{ xss.date }}</p>
           </div>
         {% endfor %}
       </div>
