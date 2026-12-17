@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1553c3fc56ee0688e1a2cecf67ad61bd",
+    "content-hash": "377693a51bb748972019839df922c8a8",
     "packages": [
         {
             "name": "doctrine/deprecations",
@@ -2761,16 +2761,16 @@
         },
         {
             "name": "voku/simple-active-record",
-            "version": "1.8.0",
+            "version": "1.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/voku/simple-active-record.git",
-                "reference": "38b11aa56edd49566c21bd29bed7540790013c5a"
+                "reference": "9f5fc61ed9468f6dfc7423978a6da82a2ff7eed8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/voku/simple-active-record/zipball/38b11aa56edd49566c21bd29bed7540790013c5a",
-                "reference": "38b11aa56edd49566c21bd29bed7540790013c5a",
+                "url": "https://api.github.com/repos/voku/simple-active-record/zipball/9f5fc61ed9468f6dfc7423978a6da82a2ff7eed8",
+                "reference": "9f5fc61ed9468f6dfc7423978a6da82a2ff7eed8",
                 "shasum": ""
             },
             "require": {
@@ -2811,9 +2811,9 @@
             ],
             "support": {
                 "issues": "https://github.com/voku/simple-active-record/issues",
-                "source": "https://github.com/voku/simple-active-record/tree/master"
+                "source": "https://github.com/voku/simple-active-record/tree/1.8.1"
             },
-            "time": "2020-04-11T00:00:21+00:00"
+            "time": "2026-12-17T22:24:43+00:00"
         },
         {
             "name": "voku/simple-cache",

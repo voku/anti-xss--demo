@@ -18,7 +18,7 @@
     "twig/twig": "^3.21",
     "voku/anti-xss": "^4.2",
     "voku/anti-xss-twig": "^4.0",
-    "voku/simple-active-record": "^1.8"
+    "voku/simple-active-record": "^1.8.1"
   },
   "config": {
     "preferred-install": "dist",
