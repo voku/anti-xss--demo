@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-use app\Twig\AntiXssFilterExtension;
 use Slim\Factory\AppFactory;
 use Slim\Views\Twig;
 use voku\helper\AntiXSS;
+use voku\twig\AntiXssExtension;
 
 \session_start();
 
@@ -45,7 +45,7 @@ $twig = Twig::create(
         'strict_variables' => $config['twig']['strict_variables'],
     ]
 );
-$twig->getEnvironment()->addExtension(new AntiXssFilterExtension($antiXss));
+$twig->getEnvironment()->addExtension(new AntiXssExtension($antiXss));
 
 foreach (\glob(ROOT . '/app/controllers/*.php', GLOB_NOSORT) as $router) {
     include $router;

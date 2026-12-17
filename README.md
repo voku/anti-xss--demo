@@ -6,7 +6,7 @@ This is the demo application for the Anti-XSS package, refreshed for a modern 20
 * **Controller / Routing**: Slim 4
 * **Model / Persistence**: ActiveRecord via `voku/simple-active-record`
 * **View / Template**: Twig 3
-* **Security**: `voku/anti-xss`
+* **Security**: `voku/anti-xss`, used in the templates through the `{% xss_clean %}` tag of `voku/anti-xss-twig`
 * **Frontend**: Bootstrap 5 + Sass + npm scripts
 
 ## Requirements
@@ -83,7 +83,7 @@ AUTO_INCREMENT=1;
 
 ## Project structure
 
-* `app/` contains the application bootstrap, config, routes, models, Twig extension, and templates
+* `app/` contains the application bootstrap, config, routes, models, and templates
 * `web/` contains the public entrypoint plus built CSS/JS assets
 * `web/scss/` and `web/js/` contain the editable frontend sources
 

@@ -16,7 +16,8 @@
     "slim/psr7": "^1.8",
     "slim/twig-view": "^3.4",
     "twig/twig": "^3.21",
-    "voku/anti-xss": "^4.1.43",
+    "voku/anti-xss": "^4.2",
+    "voku/anti-xss-twig": "^4.0",
     "voku/simple-active-record": "^1.8"
   },
   "config": {
